@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 200">
+  <!-- taban (kalın kenar) -->
+  <path d="M53 4C78 4 93 22 93 50C93 72 85 88 81 106C78 122 81 140 81 160C81 184 69 197 51 197C33 197 22 186 22 165C22 146 27 130 23 112C19 94 8 76 8 50C8 22 27 4 53 4Z" fill="#7A1622"/>
+  <!-- iç taban -->
+  <path d="M53 11C73 11 86 26 86 50C86 70 79 86 75 104C72 121 74 140 74 159C74 179 65 190 51 190C37 190 29 181 29 164C29 147 33 130 29 112C25 95 15 77 15 50C15 27 31 11 53 11Z" fill="#F4C9A8"/>
+  <!-- topuk gölgesi -->
+  <path d="M33 150C40 142 62 142 70 150C72 170 64 184 51 184C38 184 31 170 33 150Z" fill="#E3AE88"/>
+  <!-- yüzlük (burnu kapatan kısım) -->
+  <path d="M53 4C78 4 93 22 93 50C93 66 89 80 85 94C70 76 33 76 17 94C12 80 8 66 8 50C8 22 27 4 53 4Z" fill="#D2293C"/>
+  <path d="M53 4C78 4 93 22 93 50C93 66 89 80 85 94C70 76 33 76 17 94C12 80 8 66 8 50C8 22 27 4 53 4Z" fill="none" stroke="#5A0F18" stroke-width="4"/>
+  <!-- parlaklık -->
+  <path d="M30 18C40 11 58 10 70 16C60 16 44 20 34 30Z" fill="#fff" opacity=".35"/>
+  <!-- ağız kenarı dikişi -->
+  <path d="M22 88C38 74 68 74 81 88" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <!-- çiçek desenleri -->
+  <g fill="#fff">
+    <g transform="translate(36 42)"><circle r="4" cx="0" cy="-5"/><circle r="4" cx="5" cy="-1.5"/><circle r="4" cx="3" cy="4.5"/><circle r="4" cx="-3" cy="4.5"/><circle r="4" cx="-5" cy="-1.5"/><circle r="2.6" fill="#FFC93C"/></g>
+    <g transform="translate(67 34)"><circle r="3.2" cx="0" cy="-4"/><circle r="3.2" cx="4" cy="-1.2"/><circle r="3.2" cx="2.4" cy="3.6"/><circle r="3.2" cx="-2.4" cy="3.6"/><circle r="3.2" cx="-4" cy="-1.2"/><circle r="2" fill="#FFC93C"/></g>
+    <g transform="translate(58 62)"><circle r="2.6" cx="0" cy="-3.2"/><circle r="2.6" cx="3.2" cy="-1"/><circle r="2.6" cx="2" cy="2.9"/><circle r="2.6" cx="-2" cy="2.9"/><circle r="2.6" cx="-3.2" cy="-1"/><circle r="1.6" fill="#FFC93C"/></g>
+    <circle cx="24" cy="62" r="2.2"/><circle cx="50" cy="22" r="2"/><circle cx="80" cy="56" r="2"/>
+  </g>
+  <!-- taban dış çizgisi -->
+  <path d="M53 4C78 4 93 22 93 50C93 72 85 88 81 106C78 122 81 140 81 160C81 184 69 197 51 197C33 197 22 186 22 165C22 146 27 130 23 112C19 94 8 76 8 50C8 22 27 4 53 4Z" fill="none" stroke="#3B0A10" stroke-width="3"/>
+</svg>
