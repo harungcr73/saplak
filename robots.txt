@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://saplak-hamam-bocegi.vercel.app/sitemap.xml
