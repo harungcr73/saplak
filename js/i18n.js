@@ -41,7 +41,7 @@
     { code: "ku", name: "Kurmancî",         store: "tr", sound: "Şap!" }
   ];
 
-  /* Oyun içi mesajlar: {url} App Store bağlantısıyla değiştirilir */
+  /* Oyun içi mesajlar: {url} cihaza uygun mağaza bağlantısıyla değiştirilir */
   const MSG = {
     tr: { yell: ["Gel buraya seni!","Kaçamazsın!","Şaplak geliyor!"], hit: ["ŞAPLAK!", "PAT!", "ŞAK!", "HOP!"], miss: ["Kaçtı!", "Iska!", "Hızlıymış!"],
           t3: "Fena değil, Nine. Ama oyunda terlikten kaçan sensin.",
@@ -92,13 +92,13 @@
     skip: "Skip to content", nav1: "Game", nav2: "Features", nav3: "How to play", nav4: "FAQ", nav5: "Languages",
     tagline: "Dodge the slipper, don't get splatted.",
     lede: "Cino sneaked into the kitchen for a single crumb. Now Granny has her slipper. Swipe across three lanes, jump, slide and dodge the flying slippers.",
-    storeSmall: "Download on the", storeBig: "App Store",
+    storeSmall: "Download on the", storeBig: "App Store", playSmall: "Get it on", playBig: "Google Play",
     hint: "First, be Granny for a minute: tap the running roaches.",
     scoreLabel: "Splats",
     gameTitle: "An escape from the kitchen to the castle",
     gameText1: "Şaplak! is an endless runner. You are Cino, grabbing crumbs and coins in the kitchen, the supermarket and Trash Town while Granny chases you. Before she throws, a red marker lands on the floor. If it's in your lane, switch at the last moment.",
     gameText2: "A boss waits at the end of every world. Spend your coins on upgrades, unlock new characters and push your best score higher.",
-    f1t: "Price", f1d: "Free", f2t: "Devices", f2d: "iPhone and iPad", f3t: "Requires", f3d: "iOS 15 or later",
+    f1t: "Price", f1d: "Free", f2t: "Devices", f2d: "iPhone, iPad and Android", f3t: "Requires", f3d: "iOS 15 or Android 7.1 and later",
     f4t: "Age", f5t: "Size", f6t: "Languages", f6d: "10 languages",
     featTitle: "What's inside",
     c1t: "crazy characters", c1p: "Ninja, astronaut, pirate, rapper and more. Each one has its own running style and dance.",
@@ -117,8 +117,8 @@
     faqTitle: "Frequently asked questions",
     q1: "Is the game free?", a1: "Yes. Downloading and playing is free. Coin packs are available in the game, but they're optional.",
     q2: "Are there ads?", a2: "Only rewarded videos, and you decide whether to watch them. No ads pop up in the middle of a run.",
-    q3: "Which devices does it run on?", a3: "iPhone and iPad with iOS 15 or later. It plays full screen on iPad.",
-    q4: "Is it on Android?", a4: "For now it's only on the App Store.",
+    q3: "Which devices does it run on?", a3: "iPhone and iPad with iOS 15 or later, and Android phones and tablets with Android 7.1 or later. It plays full screen on iPad.",
+    q4: "Is it on Android?", a4: "Yes, you can download it free on Google Play.",
     q5: "How do I change the game's language?", a5: "Tap the flag in the top right corner of the main menu. Pick one of 10 languages, and the characters will speak it too.",
     q6: "Is it suitable for kids?", a6: "It's rated 9+ on the App Store. The action is cartoon-style: a slipper and a cockroach on the run.",
     finalTitle: "The slipper is in the air. Where are you?", finalText: "Time to switch sides: be Cino and outrun Granny.",
@@ -126,21 +126,21 @@
     igLabel: "Follow on Instagram", ytLabel: "Watch on YouTube",
     footMade: "Made by Harun Gicer.",
     supportTitle: "Support", supportText: "Found a bug or have an idea? Write to us.",
-    linksTitle: "Links", linkStore: "App Store page", linkPrivacy: "Privacy policy (Turkish)",
-    copyNote: "App Store is a trademark of Apple Inc."
+    linksTitle: "Links", linkStore: "App Store page", linkPlay: "Google Play page", linkPrivacy: "Privacy policy (Turkish)",
+    copyNote: "App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC."
   };
 
   T.es = {
     skip: "Saltar al contenido", nav1: "Juego", nav2: "Funciones", nav3: "Cómo jugar", nav4: "Preguntas", nav5: "Idiomas",
     tagline: "Esquiva la chancla, que no te aplaste.",
     lede: "Cino se coló en la cocina por una sola miga. Ahora la abuela tiene la chancla en la mano. Desliza entre tres carriles, salta, agáchate y esquiva las chanclas voladoras.",
-    storeSmall: "Descárgalo en el", storeBig: "App Store",
+    storeSmall: "Descárgalo en el", storeBig: "App Store", playSmall: "Disponible en", playBig: "Google Play",
     hint: "Primero, sé la abuela un minuto: toca las cucarachas que corren.",
     scoreLabel: "Chanclazos",
     gameTitle: "Una huida de la cocina al castillo",
     gameText1: "Şaplak! es un juego de carreras infinitas. Eres Cino: recoges migas y monedas en la cocina, el supermercado y Villa Basura mientras la abuela te persigue. Antes de lanzar, aparece una marca roja en el suelo. Si está en tu carril, cambia en el último momento.",
     gameText2: "Al final de cada mundo te espera un jefe. Usa tus monedas para mejorar, desbloquea personajes nuevos y supera tu récord.",
-    f1t: "Precio", f1d: "Gratis", f2t: "Dispositivos", f2d: "iPhone y iPad", f3t: "Requiere", f3d: "iOS 15 o posterior",
+    f1t: "Precio", f1d: "Gratis", f2t: "Dispositivos", f2d: "iPhone, iPad y Android", f3t: "Requiere", f3d: "iOS 15 o Android 7.1 y posteriores",
     f4t: "Edad", f5t: "Tamaño", f6t: "Idiomas", f6d: "10 idiomas",
     featTitle: "Qué trae el juego",
     c1t: "personajes locos", c1p: "Ninja, astronauta, pirata, rapero y más. Cada uno con su forma de correr y su baile.",
@@ -159,8 +159,8 @@
     faqTitle: "Preguntas frecuentes",
     q1: "¿El juego es gratis?", a1: "Sí. Descargarlo y jugarlo es gratis. Hay paquetes de monedas opcionales dentro del juego.",
     q2: "¿Tiene anuncios?", a2: "Solo vídeos con recompensa, y tú decides si los ves. No aparecen anuncios en mitad de una partida.",
-    q3: "¿En qué dispositivos funciona?", a3: "En iPhone y iPad con iOS 15 o posterior. En iPad se juega a pantalla completa.",
-    q4: "¿Está en Android?", a4: "Por ahora solo está en la App Store.",
+    q3: "¿En qué dispositivos funciona?", a3: "En iPhone y iPad con iOS 15 o posterior, y en móviles y tabletas con Android 7.1 o posterior. En iPad se juega a pantalla completa.",
+    q4: "¿Está en Android?", a4: "Sí, puedes descargarlo gratis en Google Play.",
     q5: "¿Cómo cambio el idioma del juego?", a5: "Toca la bandera de la esquina superior derecha del menú principal. Elige entre 10 idiomas y los personajes también lo hablarán.",
     q6: "¿Es apto para niños?", a6: "Tiene clasificación 9+ en la App Store. La acción es de dibujos animados: una chancla y una cucaracha a la fuga.",
     finalTitle: "La chancla está en el aire. ¿Dónde estás tú?", finalText: "Hora de cambiar de bando: sé Cino y escapa de la abuela.",
@@ -168,21 +168,21 @@
     igLabel: "Síguenos en Instagram", ytLabel: "Míralo en YouTube",
     footMade: "Creado por Harun Gicer.",
     supportTitle: "Soporte", supportText: "¿Encontraste un error o tienes una idea? Escríbenos.",
-    linksTitle: "Enlaces", linkStore: "Página en la App Store", linkPrivacy: "Política de privacidad (en turco)",
-    copyNote: "App Store es una marca registrada de Apple Inc."
+    linksTitle: "Enlaces", linkStore: "Página en la App Store", linkPlay: "Página en Google Play", linkPrivacy: "Política de privacidad (en turco)",
+    copyNote: "App Store es una marca registrada de Apple Inc. Google Play es una marca de Google LLC."
   };
 
   T.pt = {
     skip: "Pular para o conteúdo", nav1: "Jogo", nav2: "Recursos", nav3: "Como jogar", nav4: "Perguntas", nav5: "Idiomas",
     tagline: "Desvie do chinelo, não seja esmagado.",
     lede: "Cino entrou na cozinha atrás de uma única migalha. Agora a vovó pegou o chinelo. Deslize entre três pistas, pule, abaixe e desvie dos chinelos voadores.",
-    storeSmall: "Baixar na", storeBig: "App Store",
+    storeSmall: "Baixar na", storeBig: "App Store", playSmall: "Disponível no", playBig: "Google Play",
     hint: "Primeiro, seja a vovó por um minuto: toque nas baratas correndo.",
     scoreLabel: "Chineladas",
     gameTitle: "Uma fuga da cozinha até o castelo",
     gameText1: "Şaplak! é um jogo de corrida infinita. Você é o Cino: pega migalhas e moedas na cozinha, no supermercado e na Cidade do Lixo enquanto a vovó corre atrás de você. Antes de cada arremesso, uma marca vermelha aparece no chão. Se estiver na sua pista, mude no último segundo.",
     gameText2: "No fim de cada mundo há um chefão. Use suas moedas em melhorias, desbloqueie novos personagens e bata seu recorde.",
-    f1t: "Preço", f1d: "Grátis", f2t: "Aparelhos", f2d: "iPhone e iPad", f3t: "Requer", f3d: "iOS 15 ou posterior",
+    f1t: "Preço", f1d: "Grátis", f2t: "Aparelhos", f2d: "iPhone, iPad e Android", f3t: "Requer", f3d: "iOS 15 ou Android 7.1 e posteriores",
     f4t: "Idade", f5t: "Tamanho", f6t: "Idiomas", f6d: "10 idiomas",
     featTitle: "O que tem no jogo",
     c1t: "personagens malucos", c1p: "Ninja, astronauta, pirata, rapper e mais. Cada um com seu jeito de correr e sua dança.",
@@ -201,8 +201,8 @@
     faqTitle: "Perguntas frequentes",
     q1: "O jogo é grátis?", a1: "Sim. Baixar e jogar é grátis. Há pacotes de moedas opcionais no jogo.",
     q2: "Tem anúncios?", a2: "Só vídeos premiados, e você decide se quer assistir. Nenhum anúncio aparece no meio da corrida.",
-    q3: "Em quais aparelhos funciona?", a3: "iPhone e iPad com iOS 15 ou posterior. No iPad, roda em tela cheia.",
-    q4: "Tem para Android?", a4: "Por enquanto, só na App Store.",
+    q3: "Em quais aparelhos funciona?", a3: "iPhone e iPad com iOS 15 ou posterior, e celulares e tablets com Android 7.1 ou posterior. No iPad, roda em tela cheia.",
+    q4: "Tem para Android?", a4: "Sim, dá para baixar grátis no Google Play.",
     q5: "Como mudo o idioma do jogo?", a5: "Toque na bandeira no canto superior direito do menu principal. Escolha entre 10 idiomas, e os personagens também vão falar nele.",
     q6: "É adequado para crianças?", a6: "A classificação na App Store é 9+. A ação é de desenho animado: um chinelo e uma barata em fuga.",
     finalTitle: "O chinelo está no ar. Cadê você?", finalText: "Hora de trocar de lado: seja o Cino e fuja da vovó.",
@@ -210,21 +210,21 @@
     igLabel: "Siga no Instagram", ytLabel: "Assista no YouTube",
     footMade: "Feito por Harun Gicer.",
     supportTitle: "Suporte", supportText: "Achou um bug ou tem uma ideia? Escreva pra gente.",
-    linksTitle: "Links", linkStore: "Página na App Store", linkPrivacy: "Política de privacidade (em turco)",
-    copyNote: "App Store é uma marca registrada da Apple Inc."
+    linksTitle: "Links", linkStore: "Página na App Store", linkPlay: "Página no Google Play", linkPrivacy: "Política de privacidade (em turco)",
+    copyNote: "App Store é uma marca registrada da Apple Inc. Google Play é uma marca da Google LLC."
   };
 
   T.de = {
     skip: "Zum Inhalt springen", nav1: "Spiel", nav2: "Features", nav3: "So spielst du", nav4: "FAQ", nav5: "Sprachen",
     tagline: "Weich dem Pantoffel aus, lass dich nicht platt machen.",
     lede: "Cino hat sich für einen einzigen Krümel in die Küche geschlichen. Jetzt hat Oma den Pantoffel in der Hand. Wisch über drei Spuren, spring, rutsch und weich den fliegenden Pantoffeln aus.",
-    storeSmall: "Laden im", storeBig: "App Store",
+    storeSmall: "Laden im", storeBig: "App Store", playSmall: "Jetzt bei", playBig: "Google Play",
     hint: "Sei erst mal eine Minute lang Oma: Tipp auf die laufenden Kakerlaken.",
     scoreLabel: "Treffer",
     gameTitle: "Eine Flucht von der Küche bis zur Burg",
     gameText1: "Şaplak! ist ein Endlos-Runner. Du bist Cino und sammelst Krümel und Münzen in der Küche, im Supermarkt und in Müllstadt, während Oma dich jagt. Bevor sie wirft, erscheint eine rote Markierung auf dem Boden. Liegt sie auf deiner Spur, wechsle im letzten Moment.",
     gameText2: "Am Ende jeder Welt wartet ein Boss. Gib deine Münzen für Upgrades aus, schalte neue Figuren frei und knack deinen Rekord.",
-    f1t: "Preis", f1d: "Kostenlos", f2t: "Geräte", f2d: "iPhone und iPad", f3t: "Benötigt", f3d: "iOS 15 oder neuer",
+    f1t: "Preis", f1d: "Kostenlos", f2t: "Geräte", f2d: "iPhone, iPad und Android", f3t: "Benötigt", f3d: "iOS 15 oder Android 7.1 und neuer",
     f4t: "Alter", f5t: "Größe", f6t: "Sprachen", f6d: "10 Sprachen",
     featTitle: "Was drin steckt",
     c1t: "verrückte Figuren", c1p: "Ninja, Astronaut, Pirat, Rapper und mehr. Jede Figur hat ihren eigenen Laufstil und Tanz.",
@@ -243,8 +243,8 @@
     faqTitle: "Häufige Fragen",
     q1: "Ist das Spiel kostenlos?", a1: "Ja. Herunterladen und spielen ist kostenlos. Münzpakete im Spiel sind optional.",
     q2: "Gibt es Werbung?", a2: "Nur Belohnungsvideos, und du entscheidest, ob du sie ansiehst. Mitten im Lauf erscheint keine Werbung.",
-    q3: "Auf welchen Geräten läuft es?", a3: "Auf iPhone und iPad mit iOS 15 oder neuer. Auf dem iPad im Vollbild.",
-    q4: "Gibt es das Spiel für Android?", a4: "Bisher nur im App Store.",
+    q3: "Auf welchen Geräten läuft es?", a3: "Auf iPhone und iPad mit iOS 15 oder neuer sowie auf Smartphones und Tablets mit Android 7.1 oder neuer. Auf dem iPad im Vollbild.",
+    q4: "Gibt es das Spiel für Android?", a4: "Ja, du kannst es kostenlos bei Google Play laden.",
     q5: "Wie ändere ich die Sprache im Spiel?", a5: "Tipp auf die Flagge oben rechts im Hauptmenü. Wähl eine von 10 Sprachen, dann sprechen auch die Figuren sie.",
     q6: "Ist es für Kinder geeignet?", a6: "Im App Store ist es ab 9 Jahren freigegeben. Die Action ist im Cartoon-Stil: ein Pantoffel und eine flüchtende Kakerlake.",
     finalTitle: "Der Pantoffel fliegt. Wo bist du?", finalText: "Zeit, die Seite zu wechseln: Sei Cino und lauf Oma davon.",
@@ -252,21 +252,21 @@
     igLabel: "Auf Instagram folgen", ytLabel: "Auf YouTube ansehen",
     footMade: "Entwickelt von Harun Gicer.",
     supportTitle: "Support", supportText: "Einen Fehler gefunden oder eine Idee? Schreib uns.",
-    linksTitle: "Links", linkStore: "App-Store-Seite", linkPrivacy: "Datenschutzerklärung (Türkisch)",
-    copyNote: "App Store ist eine Marke der Apple Inc."
+    linksTitle: "Links", linkStore: "App-Store-Seite", linkPlay: "Google-Play-Seite", linkPrivacy: "Datenschutzerklärung (Türkisch)",
+    copyNote: "App Store ist eine Marke der Apple Inc. Google Play ist eine Marke von Google LLC."
   };
 
   T.fr = {
     skip: "Aller au contenu", nav1: "Jeu", nav2: "Contenu", nav3: "Comment jouer", nav4: "FAQ", nav5: "Langues",
     tagline: "Esquive la pantoufle, ne te fais pas écraser.",
     lede: "Cino s'est glissé dans la cuisine pour une seule miette. Maintenant, Mamie a sa pantoufle à la main. Glisse entre trois couloirs, saute, baisse-toi et esquive les pantoufles volantes.",
-    storeSmall: "Télécharger dans l'", storeBig: "App Store",
+    storeSmall: "Télécharger dans l'", storeBig: "App Store", playSmall: "Disponible sur", playBig: "Google Play",
     hint: "D'abord, sois Mamie une minute : touche les cafards qui courent.",
     scoreLabel: "Paf",
     gameTitle: "Une fuite de la cuisine jusqu'au château",
     gameText1: "Şaplak! est un jeu de course infinie. Tu es Cino : tu ramasses des miettes et des pièces dans la cuisine, au supermarché et à Poubelle-Ville pendant que Mamie te poursuit. Avant chaque lancer, une marque rouge apparaît au sol. Si elle est dans ton couloir, change au dernier moment.",
     gameText2: "Un boss t'attend à la fin de chaque monde. Dépense tes pièces en améliorations, débloque de nouveaux personnages et bats ton record.",
-    f1t: "Prix", f1d: "Gratuit", f2t: "Appareils", f2d: "iPhone et iPad", f3t: "Requiert", f3d: "iOS 15 ou ultérieur",
+    f1t: "Prix", f1d: "Gratuit", f2t: "Appareils", f2d: "iPhone, iPad et Android", f3t: "Requiert", f3d: "iOS 15 ou Android 7.1 et ultérieurs",
     f4t: "Âge", f5t: "Taille", f6t: "Langues", f6d: "10 langues",
     featTitle: "Ce qu'il y a dans le jeu",
     c1t: "personnages déjantés", c1p: "Ninja, astronaute, pirate, rappeur et plus encore. Chacun a sa façon de courir et sa danse.",
@@ -285,8 +285,8 @@
     faqTitle: "Questions fréquentes",
     q1: "Le jeu est-il gratuit ?", a1: "Oui. Le télécharger et y jouer est gratuit. Des packs de pièces sont proposés en option.",
     q2: "Y a-t-il des pubs ?", a2: "Seulement des vidéos récompensées, et c'est toi qui choisis de les regarder. Aucune pub n'apparaît en pleine partie.",
-    q3: "Sur quels appareils fonctionne-t-il ?", a3: "Sur iPhone et iPad avec iOS 15 ou ultérieur. Sur iPad, il s'affiche en plein écran.",
-    q4: "Est-il disponible sur Android ?", a4: "Pour l'instant, uniquement sur l'App Store.",
+    q3: "Sur quels appareils fonctionne-t-il ?", a3: "Sur iPhone et iPad avec iOS 15 ou ultérieur, et sur téléphones et tablettes avec Android 7.1 ou ultérieur. Sur iPad, il s'affiche en plein écran.",
+    q4: "Est-il disponible sur Android ?", a4: "Oui, il est gratuit sur Google Play.",
     q5: "Comment changer la langue du jeu ?", a5: "Touche le drapeau en haut à droite du menu principal. Choisis parmi 10 langues, et les personnages la parleront aussi.",
     q6: "Convient-il aux enfants ?", a6: "Il est classé 9+ sur l'App Store. L'action est façon dessin animé : une pantoufle et un cafard en fuite.",
     finalTitle: "La pantoufle est en l'air. Et toi, où es-tu ?", finalText: "C'est le moment de changer de camp : sois Cino et échappe à Mamie.",
@@ -294,21 +294,21 @@
     igLabel: "Suivre sur Instagram", ytLabel: "Regarder sur YouTube",
     footMade: "Développé par Harun Gicer.",
     supportTitle: "Assistance", supportText: "Tu as trouvé un bug ou tu as une idée ? Écris-nous.",
-    linksTitle: "Liens", linkStore: "Page App Store", linkPrivacy: "Politique de confidentialité (en turc)",
-    copyNote: "App Store est une marque d'Apple Inc."
+    linksTitle: "Liens", linkStore: "Page App Store", linkPlay: "Page Google Play", linkPrivacy: "Politique de confidentialité (en turc)",
+    copyNote: "App Store est une marque d'Apple Inc. Google Play est une marque de Google LLC."
   };
 
   T.it = {
     skip: "Vai al contenuto", nav1: "Gioco", nav2: "Caratteristiche", nav3: "Come si gioca", nav4: "FAQ", nav5: "Lingue",
     tagline: "Schiva la ciabatta, non farti spiaccicare.",
     lede: "Cino si è intrufolato in cucina per una sola briciola. Ora la nonna ha la ciabatta in mano. Scorri tra tre corsie, salta, scivola e schiva le ciabatte volanti.",
-    storeSmall: "Scarica su", storeBig: "App Store",
+    storeSmall: "Scarica su", storeBig: "App Store", playSmall: "Disponibile su", playBig: "Google Play",
     hint: "Prima fai la nonna per un minuto: tocca gli scarafaggi che corrono.",
     scoreLabel: "Ciabattate",
     gameTitle: "Una fuga dalla cucina fino al castello",
     gameText1: "Şaplak! è un endless runner. Sei Cino: raccogli briciole e monete in cucina, al supermercato e a Città Spazzatura mentre la nonna ti insegue. Prima di ogni lancio compare un segno rosso sul pavimento. Se è nella tua corsia, cambia all'ultimo momento.",
     gameText2: "Alla fine di ogni mondo ti aspetta un boss. Spendi le monete in potenziamenti, sblocca nuovi personaggi e batti il tuo record.",
-    f1t: "Prezzo", f1d: "Gratis", f2t: "Dispositivi", f2d: "iPhone e iPad", f3t: "Richiede", f3d: "iOS 15 o successivo",
+    f1t: "Prezzo", f1d: "Gratis", f2t: "Dispositivi", f2d: "iPhone, iPad e Android", f3t: "Richiede", f3d: "iOS 15 o Android 7.1 e successivi",
     f4t: "Età", f5t: "Dimensioni", f6t: "Lingue", f6d: "10 lingue",
     featTitle: "Cosa c'è nel gioco",
     c1t: "personaggi pazzi", c1p: "Ninja, astronauta, pirata, rapper e altri. Ognuno ha il suo modo di correre e il suo ballo.",
@@ -327,8 +327,8 @@
     faqTitle: "Domande frequenti",
     q1: "Il gioco è gratis?", a1: "Sì. Scaricarlo e giocarci è gratis. Nel gioco ci sono pacchetti di monete facoltativi.",
     q2: "Ci sono pubblicità?", a2: "Solo video con ricompensa, e decidi tu se guardarli. Nessuna pubblicità compare a metà partita.",
-    q3: "Su quali dispositivi funziona?", a3: "Su iPhone e iPad con iOS 15 o successivo. Su iPad gira a schermo intero.",
-    q4: "È disponibile su Android?", a4: "Per ora solo sull'App Store.",
+    q3: "Su quali dispositivi funziona?", a3: "Su iPhone e iPad con iOS 15 o successivo, e su telefoni e tablet con Android 7.1 o successivo. Su iPad gira a schermo intero.",
+    q4: "È disponibile su Android?", a4: "Sì, puoi scaricarlo gratis da Google Play.",
     q5: "Come cambio la lingua del gioco?", a5: "Tocca la bandiera in alto a destra nel menu principale. Scegli tra 10 lingue e anche i personaggi la parleranno.",
     q6: "È adatto ai bambini?", a6: "Sull'App Store è classificato 9+. L'azione è in stile cartone animato: una ciabatta e uno scarafaggio in fuga.",
     finalTitle: "La ciabatta è in volo. Tu dove sei?", finalText: "È ora di cambiare squadra: diventa Cino e scappa dalla nonna.",
@@ -336,21 +336,21 @@
     igLabel: "Seguici su Instagram", ytLabel: "Guarda su YouTube",
     footMade: "Sviluppato da Harun Gicer.",
     supportTitle: "Assistenza", supportText: "Hai trovato un bug o hai un'idea? Scrivici.",
-    linksTitle: "Link", linkStore: "Pagina App Store", linkPrivacy: "Informativa sulla privacy (in turco)",
-    copyNote: "App Store è un marchio di Apple Inc."
+    linksTitle: "Link", linkStore: "Pagina App Store", linkPlay: "Pagina Google Play", linkPrivacy: "Informativa sulla privacy (in turco)",
+    copyNote: "App Store è un marchio di Apple Inc. Google Play è un marchio di Google LLC."
   };
 
   T.ru = {
     skip: "Перейти к содержанию", nav1: "Игра", nav2: "Особенности", nav3: "Как играть", nav4: "Вопросы", nav5: "Языки",
     tagline: "Уворачивайся от тапка, не дай себя прихлопнуть.",
     lede: "Cino пробрался на кухню ради одной крошки. Теперь у бабули в руке тапок. Переключайся между тремя дорожками, прыгай, пригибайся и уворачивайся от летящих тапок.",
-    storeSmall: "Загрузите в", storeBig: "App Store",
+    storeSmall: "Загрузите в", storeBig: "App Store", playSmall: "Доступно в", playBig: "Google Play",
     hint: "Сначала побудь бабулей минутку: нажимай на бегущих тараканов.",
     scoreLabel: "Шлёп",
     gameTitle: "Побег с кухни до самого замка",
     gameText1: "Şaplak! — это бесконечный раннер. Ты Cino: собираешь крошки и монеты на кухне, в супермаркете и в Мусорном городке, а бабуля гонится за тобой. Перед броском на полу появляется красная метка. Если она на твоей дорожке, перестройся в последний момент.",
     gameText2: "В конце каждого мира ждёт босс. Трать монеты на улучшения, открывай новых персонажей и бей свой рекорд.",
-    f1t: "Цена", f1d: "Бесплатно", f2t: "Устройства", f2d: "iPhone и iPad", f3t: "Требуется", f3d: "iOS 15 или новее",
+    f1t: "Цена", f1d: "Бесплатно", f2t: "Устройства", f2d: "iPhone, iPad и Android", f3t: "Требуется", f3d: "iOS 15 или Android 7.1 и новее",
     f4t: "Возраст", f5t: "Размер", f6t: "Языки", f6d: "10 языков",
     featTitle: "Что есть в игре",
     c1t: "безумных персонажей", c1p: "Ниндзя, астронавт, пират, рэпер и другие. У каждого свой стиль бега и свой танец.",
@@ -369,8 +369,8 @@
     faqTitle: "Частые вопросы",
     q1: "Игра бесплатная?", a1: "Да. Скачать и играть можно бесплатно. Наборы монет в игре — по желанию.",
     q2: "Есть ли реклама?", a2: "Только видео за награду, и смотреть их или нет — решаешь ты. Посреди забега реклама не появляется.",
-    q3: "На каких устройствах работает?", a3: "На iPhone и iPad с iOS 15 или новее. На iPad — во весь экран.",
-    q4: "Есть ли версия для Android?", a4: "Пока только в App Store.",
+    q3: "На каких устройствах работает?", a3: "На iPhone и iPad с iOS 15 или новее, а также на телефонах и планшетах с Android 7.1 или новее. На iPad — во весь экран.",
+    q4: "Есть ли версия для Android?", a4: "Да, игру можно бесплатно скачать в Google Play.",
     q5: "Как сменить язык в игре?", a5: "Нажми на флаг в правом верхнем углу главного меню. Выбери один из 10 языков — и персонажи заговорят на нём.",
     q6: "Подходит ли игра детям?", a6: "В App Store у неё рейтинг 9+. Всё в мультяшном стиле: тапок и убегающий таракан.",
     finalTitle: "Тапок уже в воздухе. А ты где?", finalText: "Пора сменить сторону: стань Cino и убеги от бабули.",
@@ -378,21 +378,21 @@
     igLabel: "Мы в Instagram", ytLabel: "Смотреть на YouTube",
     footMade: "Разработчик: Harun Gicer.",
     supportTitle: "Поддержка", supportText: "Нашёл ошибку или есть идея? Напиши нам.",
-    linksTitle: "Ссылки", linkStore: "Страница в App Store", linkPrivacy: "Политика конфиденциальности (на турецком)",
-    copyNote: "App Store — товарный знак Apple Inc."
+    linksTitle: "Ссылки", linkStore: "Страница в App Store", linkPlay: "Страница в Google Play", linkPrivacy: "Политика конфиденциальности (на турецком)",
+    copyNote: "App Store — товарный знак Apple Inc. Google Play — товарный знак Google LLC."
   };
 
   T.id = {
     skip: "Langsung ke konten", nav1: "Game", nav2: "Fitur", nav3: "Cara main", nav4: "FAQ", nav5: "Bahasa",
     tagline: "Hindari sandalnya, jangan sampai gepeng.",
     lede: "Cino menyelinap ke dapur demi satu remah. Sekarang Nenek sudah memegang sandalnya. Geser di antara tiga jalur, lompat, merunduk, dan hindari sandal yang beterbangan.",
-    storeSmall: "Unduh di", storeBig: "App Store",
+    storeSmall: "Unduh di", storeBig: "App Store", playSmall: "Unduh di", playBig: "Google Play",
     hint: "Coba jadi Nenek dulu sebentar: ketuk kecoak yang berlarian.",
     scoreLabel: "Plak",
     gameTitle: "Kabur dari dapur sampai ke kastel",
     gameText1: "Şaplak! adalah game lari tanpa akhir. Kamu adalah Cino: kumpulkan remah dan koin di dapur, supermarket, dan Kota Sampah sementara Nenek mengejarmu. Sebelum ia melempar, tanda merah muncul di lantai. Kalau tanda itu ada di jalurmu, pindah di detik terakhir.",
     gameText2: "Di akhir setiap dunia, bos sudah menunggu. Pakai koinmu untuk upgrade, buka karakter baru, dan pecahkan rekormu.",
-    f1t: "Harga", f1d: "Gratis", f2t: "Perangkat", f2d: "iPhone dan iPad", f3t: "Butuh", f3d: "iOS 15 atau lebih baru",
+    f1t: "Harga", f1d: "Gratis", f2t: "Perangkat", f2d: "iPhone, iPad, dan Android", f3t: "Butuh", f3d: "iOS 15 atau Android 7.1 ke atas",
     f4t: "Usia", f5t: "Ukuran", f6t: "Bahasa", f6d: "10 bahasa",
     featTitle: "Isi game-nya",
     c1t: "karakter kocak", c1p: "Ninja, astronaut, bajak laut, rapper, dan banyak lagi. Masing-masing punya gaya lari dan tarian sendiri.",
@@ -411,8 +411,8 @@
     faqTitle: "Pertanyaan umum",
     q1: "Apakah game ini gratis?", a1: "Ya. Unduh dan mainkan gratis. Paket koin di dalam game bersifat opsional.",
     q2: "Ada iklan?", a2: "Hanya video berhadiah, dan kamu yang memutuskan mau menontonnya atau tidak. Tidak ada iklan yang muncul di tengah permainan.",
-    q3: "Bisa dimainkan di perangkat apa?", a3: "iPhone dan iPad dengan iOS 15 atau lebih baru. Di iPad tampil layar penuh.",
-    q4: "Ada versi Android?", a4: "Untuk sekarang hanya ada di App Store.",
+    q3: "Bisa dimainkan di perangkat apa?", a3: "iPhone dan iPad dengan iOS 15 atau lebih baru, serta ponsel dan tablet dengan Android 7.1 atau lebih baru. Di iPad tampil layar penuh.",
+    q4: "Ada versi Android?", a4: "Ya, bisa diunduh gratis di Google Play.",
     q5: "Bagaimana cara mengganti bahasa game?", a5: "Ketuk bendera di pojok kanan atas menu utama. Pilih salah satu dari 10 bahasa, karakternya juga akan bicara dalam bahasa itu.",
     q6: "Apakah cocok untuk anak-anak?", a6: "Di App Store game ini berperingkat 9+. Aksinya bergaya kartun: sebuah sandal dan kecoak yang kabur.",
     finalTitle: "Sandalnya sudah melayang. Kamu di mana?", finalText: "Saatnya ganti pihak: jadilah Cino dan kabur dari Nenek.",
@@ -420,21 +420,21 @@
     igLabel: "Ikuti di Instagram", ytLabel: "Tonton di YouTube",
     footMade: "Dibuat oleh Harun Gicer.",
     supportTitle: "Bantuan", supportText: "Menemukan bug atau punya ide? Tulis ke kami.",
-    linksTitle: "Tautan", linkStore: "Halaman App Store", linkPrivacy: "Kebijakan privasi (bahasa Turki)",
-    copyNote: "App Store adalah merek dagang Apple Inc."
+    linksTitle: "Tautan", linkStore: "Halaman App Store", linkPlay: "Halaman Google Play", linkPrivacy: "Kebijakan privasi (bahasa Turki)",
+    copyNote: "App Store adalah merek dagang Apple Inc. Google Play adalah merek dagang Google LLC."
   };
 
   T.ku = {
     skip: "Here naverokê", nav1: "Lîstik", nav2: "Taybetmendî", nav3: "Çawa tê lîstin", nav4: "Pirs", nav5: "Ziman",
     tagline: "Ji şimikê bireve, xwe nede pelçiqandin.",
     lede: "Cino ji bo tenê hûrikekê ket mitbaxê. Niha dapîr şimika xwe girtiye destê xwe. Di navbera sê rêyan de biçe aliyekî, xwe biavêje, xwe bitewîne û ji şimikên difirin bireve.",
-    storeSmall: "Ji App Store'ê", storeBig: "Belaş daxe",
+    storeSmall: "Ji App Store'ê", storeBig: "Belaş daxe", playSmall: "Ji Google Play'ê", playBig: "Belaş daxe",
     hint: "Pêşî deqeyekê bibe dapîr: li sîsirkên ku direvin bixe.",
     scoreLabel: "Şap",
     gameTitle: "Revînek ji mitbaxê heta kelehê",
     gameText1: "Şaplak! lîstikeke bazdana bêdawî ye. Tu Cino yî: di mitbaxê, li sûkê û li Bajarê Gemaran de hûrik û zêran berhev dikî, dapîr jî li pey te ye. Berî ku şimikê biavêje, nîşaneke sor li erdê xuya dibe. Heke ew li ser rêya te be, di kêliya dawî de rêya xwe biguherîne.",
     gameText2: "Li dawiya her cîhanekê serokek li benda te ye. Bi zêrên xwe hêzan xurt bike, karakterên nû veke û rekora xwe bişkîne.",
-    f1t: "Biha", f1d: "Belaş", f2t: "Amûr", f2d: "iPhone û iPad", f3t: "Pergal", f3d: "iOS 15 û nûtir",
+    f1t: "Biha", f1d: "Belaş", f2t: "Amûr", f2d: "iPhone, iPad û Android", f3t: "Pergal", f3d: "iOS 15, Android 7.1 û nûtir",
     f4t: "Temen", f5t: "Mezinahî", f6t: "Ziman", f6d: "10 ziman",
     featTitle: "Di lîstikê de çi heye",
     c1t: "karakterên dîn", c1p: "Ninja, astronot, korsan, rapper û hîn zêdetir. Her yek bi şêwaza xwe ya bazdanê û dansa xwe.",
@@ -453,8 +453,8 @@
     faqTitle: "Pirsên pir tên pirsîn",
     q1: "Lîstik belaş e?", a1: "Erê. Daxistin û lîstin belaş e. Pakêtên zêran ên di lîstikê de bi dilê te ne.",
     q2: "Reklam hene?", a2: "Tenê vîdyoyên bi xelat hene û temaşekirina wan bi dilê te ye. Di nîvê lîstikê de reklam dernakevin.",
-    q3: "Li ser kîjan amûran dixebite?", a3: "Li ser iPhone û iPad'ên bi iOS 15 an nûtir. Li ser iPad'ê bi ekrana tije.",
-    q4: "Ji bo Android heye?", a4: "Niha tenê li App Store'ê heye.",
+    q3: "Li ser kîjan amûran dixebite?", a3: "Li ser iPhone û iPad'ên bi iOS 15 an nûtir, û li ser telefon û tabletên bi Android 7.1 an nûtir. Li ser iPad'ê bi ekrana tije.",
+    q4: "Ji bo Android heye?", a4: "Erê, tu dikarî wê belaş ji Google Play'ê daxî.",
     q5: "Zimanê lîstikê çawa diguherim?", a5: "Li ala ya li quncika jor a rastê ya menuya sereke bixe. Ji 10 zimanan yekê hilbijêre; karakter jî wê bi wî zimanî biaxivin.",
     q6: "Ji bo zarokan guncav e?", a6: "Li App Store'ê 9+ e. Çalakî bi şêwaza kartonê ye: şimikek û sîsirkek ku direve.",
     finalTitle: "Şimik li hewayê ye. Tu li ku yî?", finalText: "Dema guhertina aliyan e: bibe Cino û ji dapîrê bireve.",
@@ -462,8 +462,8 @@
     igLabel: "Li Instagram'ê bişopîne", ytLabel: "Li YouTube'ê temaşe bike",
     footMade: "Ji aliyê Harun Gicer ve hatiye çêkirin.",
     supportTitle: "Alîkarî", supportText: "Te çewtiyek dît an ramaneke te heye? Ji me re binivîse.",
-    linksTitle: "Girêdan", linkStore: "Rûpela App Store'ê", linkPrivacy: "Siyaseta nepeniyê (bi tirkî)",
-    copyNote: "App Store marqeyeke Apple Inc. e."
+    linksTitle: "Girêdan", linkStore: "Rûpela App Store'ê", linkPlay: "Rûpela Google Play'ê", linkPrivacy: "Siyaseta nepeniyê (bi tirkî)",
+    copyNote: "App Store marqeyeke Apple Inc. e. Google Play marqeyeke Google LLC ye."
   };
 
   window.SAPLAK_I18N = { FLAGS, LANGS, MSG, T };

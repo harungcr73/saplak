@@ -5,6 +5,8 @@
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const { FLAGS, LANGS, MSG, T } = window.SAPLAK_I18N;
   const storeUrl = cc => `https://apps.apple.com/${cc}/app/${APP_ID}`;
+  const playUrl = code => `https://play.google.com/store/apps/details?id=com.harungicer.slipperescape&hl=${code === "ku" ? "tr" : code}`;
+  const isAndroid = /Android/i.test(navigator.userAgent);
 
   /* ================= Bayraklar ================= */
   function paintFlags(root = document) {
@@ -42,6 +44,7 @@
     document.getElementById("langCode").textContent = lang.toUpperCase();
     langBtn.setAttribute("aria-label", MSG[lang].pick + ": " + meta.name);
     document.querySelectorAll('a[href*="apps.apple.com"]').forEach(a => { a.href = storeUrl(meta.store); });
+    document.querySelectorAll('a[href*="play.google.com"]').forEach(a => { a.href = playUrl(lang); });
     document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     if (remember) { try { localStorage.setItem("saplak-lang", lang); } catch (e) {} }
   }
@@ -341,7 +344,7 @@
       scoreBox.classList.remove("bump"); void scoreBox.offsetWidth; scoreBox.classList.add("bump");
       pop(x, y - 30, pick(m.hit) + (hits > 1 ? " x" + hits : ""));
       if (navigator.vibrate) navigator.vibrate(25);
-      const url = storeUrl((LANGS.find(l => l.code === lang) || LANGS[0]).store);
+      const url = isAndroid ? playUrl(lang) : storeUrl((LANGS.find(l => l.code === lang) || LANGS[0]).store);
       if (score >= 3 && score - hits < 3) say(m.t3);
       else if (score >= 10 && score - hits < 10) say(m.t10.replace("{url}", url));
       else if (score >= 25 && score - hits < 25) say(m.t25);
